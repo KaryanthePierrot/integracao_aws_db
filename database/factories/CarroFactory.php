@@ -26,7 +26,7 @@ class CarroFactory extends Factory
         return [
             'modelo' => fake()->randomElement($modelos),
             'cor' => fake()->randomElement($cores),
-            'valor' => fake()->randomFloat(2, 50000, 300000),
+            'valor' => fake()->randomFloat(2, 50000, 90000),
             'fabricante' => fake()->randomElement($fabricantes),
             'anoFabricacao' => fake()->numberBetween(2010, (int) date('Y')),
         ];
